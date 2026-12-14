@@ -46,6 +46,8 @@ vim.keymap.set("n", "<Leader>S", ":sort<CR>", {desc="Sort"})
 
 vim.keymap.set("n", "<Leader>vr", ":hi Visual term=reverse cterm=reverse gui=reverse<CR>", {desc="Visual Reverse"})
 
+vim.keymap.set("n", "<Leader>cc", ":cclose<CR>", {desc="Close Quick View"})
+
 vim.keymap.set('t', '<Esc><Esc>', '<C-\\><C-n>', { desc = 'Exit terminal mode' })
 vim.keymap.set('n', '<Leader>bx', ':bdelete<CR>', { desc = 'Buffer Delete' })
 
