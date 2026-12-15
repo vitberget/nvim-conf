@@ -15,14 +15,14 @@ return {
             require("mason-lspconfig").setup { }
         end
     },
-    {
-        "jay-babu/mason-nvim-dap.nvim",
-        config = function ()
-            require("mason-nvim-dap").setup({
-                ensure_installed = { "codelldb", }
-            })
-        end
-    },
+    -- {
+    --     "jay-babu/mason-nvim-dap.nvim",
+    --     config = function ()
+    --         require("mason-nvim-dap").setup({
+    --             ensure_installed = { "codelldb", }
+    --         })
+    --     end
+    -- },
     {
         'mrcjkb/rustaceanvim',
         version = '^9', -- Recommended
